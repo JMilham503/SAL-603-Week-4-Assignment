@@ -1,0 +1,11 @@
+The provided instructions are as follows:
+1) Create a new Jupyter notebook and name it assignment4. Include the following code in the first
+cellin order to allow output all print statements and to load the correct packages.
+2) Choose a league, season, and 4 teams within the league. For the given season, collect the roster
+table from sports reference for ALL 4 teams. This should result in you having 4 different CSVs
+(one for each team).
+3) In your notebook file, read all 4 CSVs in, with the index being the player name.
+4) Concatenate the 4 tables into 1 all-inclusive table.
+5) Write the concatenated table to CSV. (Note: the index SHOULD be included)
+6) Add the written CSV file to your GitHub repository that you created in Lab Activity 3.
+7) Submit your assignment4 notebook file, as well as the link to your GitHub repository.
